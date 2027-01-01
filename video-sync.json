@@ -1,0 +1,17 @@
+{
+  "package": "universal-video-skills",
+  "version": "0.4.1",
+  "skills": [
+    "assembly-and-delivery",
+    "character-consistency",
+    "cinematic-direction",
+    "dialogue-and-audio",
+    "editing-existing-footage",
+    "model-adapters",
+    "story-and-shots",
+    "video-production",
+    "video-prompt-craft",
+    "video-qa"
+  ],
+  "synced": "2027-01-01"
+}

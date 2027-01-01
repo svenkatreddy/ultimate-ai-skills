@@ -1,0 +1,40 @@
+{
+  "author": "Smarty (https://github.com/svenkatreddy)",
+  "description": "Install once, then just ask. The core skill pack for any AI agent: research, writing, coding help, video making, and the good sense to check before it installs anything.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "skills/",
+    "scripts/",
+    "examples/",
+    "video-sync.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "homepage": "https://ultimate-ai-skills.vercel.app",
+  "keywords": [
+    "ai",
+    "agent-skills",
+    "core",
+    "research",
+    "video-generation",
+    "prompt-engineering",
+    "skill-audit"
+  ],
+  "license": "MIT",
+  "name": "ultimate-ai-skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/svenkatreddy/ultimate-ai-skills.git"
+  },
+  "version": "1.0.0",
+  "dependencies": {
+    "universal-video-skills": "0.4.1"
+  },
+  "scripts": {
+    "test": "bash scripts/smoke-test.sh",
+    "sync-video": "python3 scripts/sync_video.py"
+  }
+}

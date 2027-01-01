@@ -1,0 +1,16 @@
+node_modules/
+
+# Video skills are not copied into this repo. They come from
+# the pinned universal-video-skills npm dependency and are
+# synced in at test and release time. The two platform skills
+# in that package stay out of core. See scripts/sync_video.py
+skills/assembly-and-delivery/
+skills/character-consistency/
+skills/cinematic-direction/
+skills/dialogue-and-audio/
+skills/editing-existing-footage/
+skills/model-adapters/
+skills/story-and-shots/
+skills/video-production/
+skills/video-prompt-craft/
+skills/video-qa/
